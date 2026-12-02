@@ -1,0 +1,61 @@
+name: Vietnam war film (draft)
+
+# Renders films/vietnam-war on Linux: photos, map, scratch voice (espeak-ng, Vietnamese), probes, 1280x720 draft.
+# Run it from the Actions tab (Run workflow), then download the "vietnam-war-draft" artifact.
+on:
+  workflow_dispatch:
+
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg, espeak-ng and the Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng fonts-dejavu-core libgl1 libegl1 libfontconfig1
+          pip install -q -r requirements.txt
+      - name: Fonts with Vietnamese diacritics (Oswald, SIL OFL)
+        run: |
+          P=films/vietnam-war
+          mkdir -p $P/fonts
+          curl -fsSL "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/Oswald%5Bwght%5D.ttf" -o $P/fonts/cond.ttf
+          echo "cond.ttf: Oswald, SIL Open Font License 1.1, from google/fonts" > $P/fonts/LICENSES.txt
+      - name: Images, map, beat table
+        run: |
+          S=skills/cinematic-film/scripts; P=films/vietnam-war
+          python $S/fetch_commons.py get --project $P
+          python $S/fetch_commons.py credits --project $P
+          python $S/make_map.py --project $P
+          python $S/prep_assets.py --project $P
+          python $S/make_beats.py --project $P
+      - name: Scratch voice (Vietnamese) and timing
+        run: |
+          S=skills/cinematic-film/scripts; P=films/vietnam-war
+          python $S/tts_say.py --project $P --voice vi
+          python $S/split_takes.py --project $P
+          python $S/build_narration.py --project $P
+          cat $P/audio/timing.json | head -n 12
+      - name: Stills for review
+        run: |
+          S=skills/cinematic-film/scripts; P=films/vietnam-war
+          python $S/render.py --project $P --probe 2,6,10,14,18,22,26,30,34,38,42,46,50,54,58 --size 1280x720
+      - name: Draft video
+        run: |
+          S=skills/cinematic-film/scripts; P=films/vietnam-war
+          python $S/render.py --project $P --size 1280x720 --workers 2 --out out/draft.mp4 --audio audio/narration.m4a
+          python $S/burn_captions.py --project $P --srt-only --out out/draft.srt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: vietnam-war-draft
+          path: |
+            films/vietnam-war/out
+            films/vietnam-war/credits.md
+            films/vietnam-war/beats.md
+            films/vietnam-war/photos.json
+            films/vietnam-war/audio/timing.json
+            films/vietnam-war/audio/lines/split_report.json

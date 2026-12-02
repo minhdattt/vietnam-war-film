@@ -1,0 +1,69 @@
+{
+ "title": "Chiến tranh Việt Nam",
+ "language": "vi",
+ "takes": [
+  {"take": "T01_cold_open", "lines": [
+   {"id": 1, "text": "Ngày 30 tháng 4 năm 1975, xe tăng đâm sập cổng Dinh Độc Lập, ở Sài Gòn.",
+    "spoken": "Ngày ba mươi tháng Tư năm một chín bảy lăm, xe tăng đâm sập cổng Dinh Độc Lập, ở Sài Gòn.",
+    "hero": "ngày tháng cỡ lớn, rồi ghim bản đồ tại Sài Gòn; ảnh Dinh Độc Lập hạ xuống (ghi chú: ảnh hiện nay)", "typed": "30.4.1975 · SÀI GÒN"},
+   {"id": 2, "text": "Gần ba mươi năm chiến tranh khép lại trong một buổi sáng.",
+    "spoken": "Gần ba mươi năm chiến tranh khép lại trong một buổi sáng.",
+    "hero": "bộ đếm chạy lên 30 NĂM bên dưới ảnh", "typed": "30 NĂM"},
+   {"id": 3, "text": "Sáu mươi giây cho ba mươi năm lịch sử.",
+    "spoken": "Sáu mươi giây cho ba mươi năm lịch sử.",
+    "hero": "vòng bút đỏ quanh ảnh; tiêu đề hiện sau câu", "typed": "tiêu đề CHIẾN TRANH VIỆT NAM · 1945–1975", "gap_after": 1.2}
+  ]},
+  {"take": "T02_doc_lap_den_dien_bien_phu", "lines": [
+   {"id": 4, "text": "Ba mươi năm trước, ngày 2 tháng 9 năm 1945, ông Hồ Chí Minh đọc Tuyên ngôn Độc lập ở Hà Nội.",
+    "spoken": "Ba mươi năm trước, ngày hai tháng Chín năm một chín bốn lăm, ông Hồ Chí Minh đọc Tuyên ngôn Độc lập ở Hà Nội.",
+    "hero": "dây đỏ từ Sài Gòn lên Hà Nội trên bản đồ; ảnh Quảng trường Ba Đình", "typed": "HÀ NỘI · 2.9.1945"},
+   {"id": 5, "text": "Pháp quay trở lại, và cuộc kháng chiến kéo dài tám năm.",
+    "spoken": "Pháp quay trở lại, và cuộc kháng chiến kéo dài tám năm.",
+    "hero": "bộ đếm 8 NĂM; ảnh tư liệu giữ nguyên trên tường", "typed": "8 NĂM"},
+   {"id": 6, "text": "Năm 1954, quân Pháp thất bại ở Điện Biên Phủ.",
+    "spoken": "Năm một chín năm tư, quân Pháp thất bại ở Điện Biên Phủ.",
+    "hero": "camera bay lên tây bắc; ảnh tù binh Pháp; con dấu rơi đúng chữ 'thất bại'", "typed": "con dấu 7.5.1954"},
+   {"id": 7, "text": "Hiệp định Genève chia đất nước thành hai miền, tại vĩ tuyến mười bảy.",
+    "spoken": "Hiệp định Genève chia đất nước thành hai miền, tại vĩ tuyến mười bảy.",
+    "hero": "đường kẻ ngang cắt bản đồ tại vĩ tuyến", "typed": "17°B", "gap_after": 1.0}
+  ]},
+  {"take": "T03_chien_tranh_leo_thang", "lines": [
+   {"id": 8, "text": "Năm 1965, thủy quân lục chiến Mỹ đổ bộ lên bãi biển Đà Nẵng.",
+    "spoken": "Năm một chín sáu lăm, thủy quân lục chiến Mỹ đổ bộ lên bãi biển Đà Nẵng.",
+    "hero": "camera trượt xuống Đà Nẵng; ảnh đổ bộ của NARA", "typed": "ĐÀ NẴNG"},
+   {"id": 9, "text": "Chẳng bao lâu, hơn nửa triệu lính Mỹ có mặt ở miền Nam.",
+    "spoken": "Chẳng bao lâu, hơn nửa triệu lính Mỹ có mặt ở miền Nam.",
+    "hero": "bộ đếm chạy lên con số cao nhất (khoảng 543.000, năm 1969)", "typed": "543.000"},
+   {"id": 10, "text": "Đêm Tết Mậu Thân 1968, hàng chục đô thị bị tấn công gần như cùng lúc.",
+    "spoken": "Đêm Tết Mậu Thân, năm một chín sáu tám, hàng chục đô thị bị tấn công gần như cùng lúc.",
+    "hero": "ảnh Đại sứ quán Mỹ ở Sài Gòn; nhiều chấm đỏ nổ trên bản đồ", "typed": "31.1.1968"},
+   {"id": 11, "text": "Ngày 27 tháng 1 năm 1973, Hiệp định Paris được ký, và quân Mỹ rút đi.",
+    "spoken": "Ngày hai mươi bảy tháng Một năm một chín bảy ba, Hiệp định Paris được ký, và quân Mỹ rút đi.",
+    "hero": "ảnh lễ ký Hiệp định Paris; một đường lui chạy ra khỏi bản đồ", "typed": "PARIS · 27.1.1973", "gap_after": 1.0}
+  ]},
+  {"take": "T04_ket_thuc", "lines": [
+   {"id": 12, "text": "Hai năm sau, xe tăng lại tiến vào Sài Gòn, và chiến tranh kết thúc.",
+    "spoken": "Hai năm sau, xe tăng lại tiến vào Sài Gòn, và chiến tranh kết thúc.",
+    "hero": "camera quay lại Dinh Độc Lập, hoàn lại cảnh mở đầu", "typed": ""},
+   {"id": 13, "text": "Ước tính hàng triệu người Việt Nam thiệt mạng, cùng hơn năm mươi tám nghìn lính Mỹ.",
+    "spoken": "Ước tính hàng triệu người Việt Nam thiệt mạng, cùng hơn năm mươi tám nghìn lính Mỹ.",
+    "hero": "hai bộ đếm cạnh nhau", "typed": "HÀNG TRIỆU NGƯỜI VIỆT · 58.000+ LÍNH MỸ"},
+   {"id": 14, "text": "Đất nước thống nhất, nhưng những vết thương còn rất lâu mới lành.",
+    "spoken": "Đất nước thống nhất, nhưng những vết thương còn rất lâu mới lành.",
+    "hero": "kéo lùi toàn cảnh: cả bức tường tư liệu", "typed": ""}
+  ]}
+ ],
+ "fact_notes": [
+  "30/4/1975: xe tăng QĐNDVN húc đổ cổng Dinh Độc Lập (khoảng 10h45), Tổng thống Dương Văn Minh tuyên bố đầu hàng khoảng 11h30. Nguồn cần kiểm tra: tư liệu Bảo tàng Lịch sử Quân sự VN / Wikipedia (chỉ để lấy hướng).",
+  "'Gần ba mươi năm': từ cuộc kháng chiến chống Pháp bùng nổ 19/12/1946 đến 30/4/1975 là gần 29 năm; từ 2/9/1945 đúng 30 năm.",
+  "2/9/1945: Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình, Hà Nội.",
+  "Kháng chiến chống Pháp: 19/12/1946 đến 7/5/1954, khoảng tám năm (thường được trích dẫn).",
+  "Điện Biên Phủ: quân Pháp đầu hàng ngày 7/5/1954 sau trận đánh bắt đầu 13/3/1954.",
+  "Hiệp định Genève ký 21/7/1954, chia tạm thời tại vĩ tuyến 17 (sông Bến Hải).",
+  "8/3/1965: khoảng 3.500 lính thủy đánh bộ Mỹ đổ bộ lên Đà Nẵng, đơn vị chiến đấu mặt đất đầu tiên.",
+  "Quân Mỹ ở Việt Nam đạt đỉnh khoảng 543.000 người (tháng 4/1969), con số thường được trích dẫn.",
+  "Tổng tấn công Tết Mậu Thân bắt đầu đêm 30 rạng 31/1/1968, đánh vào hàng chục thành phố, thị xã và cả Đại sứ quán Mỹ ở Sài Gòn.",
+  "Hiệp định Paris ký 27/1/1973; quân Mỹ rút hết vào tháng 3/1973.",
+  "Thiệt hại: ước tính số người Việt chết (cả hai bên, quân sự và dân thường) dao động từ khoảng 1,5 đến 3,5 triệu tùy nguồn, nên chỉ nói 'ước tính hàng triệu'. Lính Mỹ tử trận: hơn 58.000 (Bức tường Tưởng niệm ghi khoảng 58.300 tên)."
+ ]
+}

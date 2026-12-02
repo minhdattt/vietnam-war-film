@@ -1,0 +1,17 @@
+{
+ "grade": "bw",
+ "photos": [
+  {"id": "P01", "what": "Dinh Độc Lập / Dinh Thống Nhất, Sài Gòn (ảnh hiện nay, không phải ngày 30/4/1975)", "kind": "photo", "commons": "File:Independence Palace.jpg"},
+  {"id": "P02", "what": "Quảng trường Ba Đình, 2/9/1945", "kind": "photo", "commons": "File:Ba Dinh Square September 2nd, 1945.jpg"},
+  {"id": "P03", "what": "Tù binh Pháp tại Điện Biên Phủ, 1954", "kind": "photo", "commons": "File:Dien Bien Phu 1954 French prisoners.jpg"},
+  {"id": "P04", "what": "Lính thủy đánh bộ Mỹ trên bãi biển Đà Nẵng, 1965", "kind": "photo",
+   "commons": "File:Da Nang, Vietnam. A young Marine private waits on the beach during the Marine landing. - NARA - 532432 (restored).jpg"},
+  {"id": "P05", "what": "Đại sứ quán Mỹ, Sài Gòn, tháng 1/1968", "kind": "photo", "commons": "File:US Embassy, Saigon, January 1968.jpg"},
+  {"id": "P06", "what": "Ký Hiệp định Paris, 27/1/1973", "kind": "photo", "commons": "File:Vietnam peace agreement signing.jpg"}
+ ],
+ "recreations": [],
+ "notes": [
+  "Chưa chạy fetch_commons.py: cần kiểm tra giấy phép của từng ảnh (đặc biệt P02, P03, P05). Ảnh 'không rõ bản quyền' sẽ bị từ chối hoặc phải thay.",
+  "Chưa có ảnh xe tăng 30/4/1975 đã xác nhận miễn phí bản quyền; P01 là ảnh hiện nay nên phải ghi rõ như vậy trên màn hình. Không dùng ảnh thay thế gây hiểu nhầm."
+ ]
+}
