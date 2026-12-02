@@ -18,6 +18,19 @@ Workflow [vietnam-film.yml](../../.github/workflows/vietnam-film.yml): push repo
 `vietnam-war-draft` về xem trước. `scene.py` chưa từng được chạy, nên lần đầu rất có thể cần chỉnh tọa độ
 sau khi xem ảnh still.
 
+## Giọng đọc
+
+`tts_edgetts.py` dùng Microsoft Edge TTS (miễn phí, không cần tài khoản) với giọng tiếng Việt thật, thay cho
+espeak-ng nghe không ra chữ. Mỗi câu được đọc riêng nên bỏ được bước cắt take:
+
+```bash
+pip install edge-tts
+python films/vietnam-war/tts_edgetts.py --project films/vietnam-war --voice vi-VN-NamMinhNeural
+python skills/cinematic-film/scripts/build_narration.py --project films/vietnam-war
+```
+
+Muốn giọng nữ thì dùng `--voice vi-VN-HoaiMyNeural`, đọc chậm hơn thì `--rate -5%`.
+
 ## Thứ tự chạy (trên máy có Python)
 
 ```bash

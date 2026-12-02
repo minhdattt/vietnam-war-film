@@ -38,13 +38,13 @@ jobs:
           python $S/make_map.py --project $P
           python $S/prep_assets.py --project $P
           python $S/make_beats.py --project $P
-      - name: Scratch voice (Vietnamese) and timing
+      - name: Voice (Microsoft Edge TTS, Vietnamese) and timing
         run: |
           S=skills/cinematic-film/scripts; P=films/vietnam-war
-          python $S/tts_say.py --project $P --voice vi
-          python $S/split_takes.py --project $P
+          pip install -q edge-tts
+          python $P/tts_edgetts.py --project $P --voice vi-VN-NamMinhNeural
           python $S/build_narration.py --project $P
-          cat $P/audio/timing.json | head -n 12
+          head -c 600 $P/audio/timing.json; echo
       - name: Stills for review
         run: |
           S=skills/cinematic-film/scripts; P=films/vietnam-war
@@ -59,9 +59,10 @@ jobs:
         with:
           name: vietnam-war-draft
           path: |
-            films/vietnam-war/out
+            films/vietnam-war/out/draft.mp4
+            films/vietnam-war/out/draft.srt
+            films/vietnam-war/out/probe
+            films/vietnam-war/audio/narration.m4a
             films/vietnam-war/credits.md
             films/vietnam-war/beats.md
-            films/vietnam-war/photos.json
             films/vietnam-war/audio/timing.json
-            films/vietnam-war/audio/lines/split_report.json
