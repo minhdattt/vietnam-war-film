@@ -1,0 +1,23 @@
+{
+ "grade": "bw",
+ "photos": [
+  {"id": "P01", "what": "Dinh Độc Lập, Sài Gòn (ảnh năm 2025, không phải ngày 30/4/1975)", "kind": "photo", "commons": "File:Independence Palace.jpg"},
+  {"id": "P02", "what": "Quảng trường Ba Đình, 2/9/1945", "kind": "photo", "commons": "File:Ba Dinh Square September 2nd, 1945.jpg"},
+  {"id": "P03", "what": "Tù binh Pháp tại Điện Biên Phủ, 1954", "kind": "photo", "commons": "File:Dien Bien Phu 1954 French prisoners.jpg"},
+  {"id": "P04", "what": "Lính thủy đánh bộ Mỹ trên bãi biển Đà Nẵng, 1965", "kind": "photo",
+   "commons": "File:Da Nang, Vietnam. A young Marine private waits on the beach during the Marine landing. - NARA - 532432 (restored).jpg"},
+  {"id": "P05", "what": "Đại sứ quán Mỹ, Sài Gòn, tháng 1/1968", "kind": "photo", "commons": "File:US Embassy, Saigon, January 1968.jpg"},
+  {"id": "P06", "what": "Ký Hiệp định Paris, 27/1/1973", "kind": "photo", "commons": "File:Vietnam peace agreement signing.jpg"},
+  {"id": "P07", "what": "Chân dung Hồ Chí Minh, 1946", "kind": "photo", "commons": "File:Ho Chi Minh - 1946 Portrait (cropped).jpg"},
+  {"id": "P08", "what": "Hội nghị Genève, 1954", "kind": "photo", "commons": "File:1954 Geneva Conference.jpg"},
+  {"id": "P09", "what": "Ngô Đình Diệm tại Washington, 1957", "kind": "photo", "commons": "File:Ngo Dinh Diem at Washington - ARC 542189.jpg"},
+  {"id": "P10", "what": "Tổng thống Johnson ký nghị quyết Vịnh Bắc Bộ, 1964", "kind": "photo",
+   "commons": "File:President Lyndon B. Johnson signs Gulf of Tonkin resolution - NARA - 192484.jpg"},
+  {"id": "P11", "what": "F-105 trong một chuyến ném bom miền Bắc, 1966", "kind": "photo", "commons": "File:F-105 during bomb run over North Vietnam 1966.JPG"},
+  {"id": "P12", "what": "Lính thủy đánh bộ Mỹ và xe tăng ở Thành nội Huế, 1968", "kind": "photo", "commons": "File:1.5 Marines advance with tank support in Hue Citadel.jpg"},
+  {"id": "P13", "what": "Trao trả tù binh Mỹ, 1973", "kind": "photo", "commons": "File:BR, Vietnam, 1973, POW Homecoming, file 03.jpg"},
+  {"id": "P14", "what": "Trực thăng bị đẩy xuống biển từ tàu USS Okinawa, di tản tháng 4/1975", "kind": "photo",
+   "commons": "File:South Vietnamese helicopter is pushed over the side of the USS Okinawa during Operation Frequent Wind, April 1975.jpg"}
+ ],
+ "recreations": []
+}

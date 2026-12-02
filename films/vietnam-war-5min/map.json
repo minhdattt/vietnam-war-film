@@ -1,0 +1,17 @@
+{
+ "maps": [{
+  "name": "vietnam",
+  "source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json",
+  "object": "countries",
+  "projection": {"type": "mercator", "lon0": 106},
+  "keep": ["Vietnam"],
+  "neighbors": {"source": "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json", "object": "countries",
+                "keep": ["Laos", "Cambodia", "China", "Thailand"], "dark": ["China", "Thailand"], "clip": [96, 7, 120, 28]},
+  "places": {"Hà Nội": [21.03, 105.85], "Điện Biên Phủ": [21.39, 103.02], "Bến Hải (vĩ tuyến 17)": [16.9, 107.1],
+             "Đà Nẵng": [16.05, 108.2], "Sài Gòn": [10.78, 106.70],
+             "Huế": [16.46, 107.59], "Quy Nhơn": [13.78, 109.22], "Nha Trang": [12.24, 109.20],
+             "Buôn Ma Thuột": [12.67, 108.04], "Pleiku": [13.98, 108.00], "Cần Thơ": [10.03, 105.78], "Mỹ Tho": [10.36, 106.36],
+             "Hải Phòng": [20.86, 106.68], "Thanh Hóa": [19.8, 105.78], "Vinh": [18.67, 105.68], "Đồng Hới": [17.47, 106.6],
+             "Lào": [18.0, 103.8], "Campuchia": [12.5, 104.9], "Vịnh Bắc Bộ": [19.0, 107.6]}
+ }]
+}

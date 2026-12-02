@@ -17,4 +17,5 @@ python $S/render.py       --project films/<name> --size 1280x720 --out out/draft
 
 | Project | Title | Length | State |
 | --- | --- | --- | --- |
-| [vietnam-war](vietnam-war/) | Chiến tranh Việt Nam | ~60 s | script + beat table, waiting for approval |
+| [vietnam-war-5min](vietnam-war-5min/) | Chiến tranh Việt Nam 1945–1975 | ~5 min | 66 lines, 11 chapters, rendered by `vietnam-film-5min.yml` |
+| [vietnam-war](vietnam-war/) | Chiến tranh Việt Nam | ~60 s | 14 lines, rendered by `vietnam-film.yml` |
