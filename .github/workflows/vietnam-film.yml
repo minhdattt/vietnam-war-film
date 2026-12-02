@@ -1,9 +1,15 @@
 name: Vietnam war film (draft)
 
 # Renders films/vietnam-war on Linux: photos, map, scratch voice (espeak-ng, Vietnamese), probes, 1280x720 draft.
-# Run it from the Actions tab (Run workflow), then download the "vietnam-war-draft" artifact.
+# It runs on every push that touches the film, and from the Actions tab (Run workflow).
+# Download the "vietnam-war-draft" artifact from the run to watch the draft.
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "films/vietnam-war/**"
+      - "skills/cinematic-film/scripts/**"
+      - ".github/workflows/vietnam-film.yml"
 
 jobs:
   film:
